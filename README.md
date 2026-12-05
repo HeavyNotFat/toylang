@@ -1,3 +1,9 @@
+> [!NOTE]
+>
+> 建议查看更现代化、更人性化以及更快的新编程语言（原生支持中文编程） —— [EPScript - Github](https://github.com/HeavyNotFat/EPScript).
+>
+> It's recommended to adapt a modern, user-friendly and faster new PL with native Chinese Programming Support: [EPScript - Github](https://github.com/HeavyNotFat/EPScript)
+
 # ToyLang
 
 网站 ： [ToyLang](https://toy.nekocode.top)
